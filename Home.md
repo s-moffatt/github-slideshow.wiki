@@ -11,5 +11,5 @@ You opened me!
 </details>
 
 <details><summary>What does summary do?</summary>
-Answer: Wrap the header inside `&lt;summary&gt;`. Wrap the whole thing (including summary with `&lt;detail&gt;`)
+Answer: Wrap the header inside `&lt;summary&gt;`. Wrap the whole thing (including summary inside `&lt;detail&gt;`)
 </details>
